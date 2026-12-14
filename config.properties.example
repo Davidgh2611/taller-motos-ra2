@@ -1,0 +1,12 @@
+# Copia este fichero con el nombre config.properties y edítalo.
+# config.properties NO se sube a Git (está en .gitignore).
+# Si no existe config.properties, el proyecto usa SQLite con el fichero taller.db.
+
+# --- Opción A: SQLite (por defecto) ---
+db.url=jdbc:sqlite:taller.db
+
+# --- Opción B: MariaDB (borra el # de las tres líneas y comenta la de SQLite) ---
+#db.url=jdbc:mariadb://localhost:3306/taller_motos
+#db.user=taller_app
+#db.password=CAMBIA_ESTA_CLAVE
+# También puedes no poner la contraseña aquí y definir la variable de entorno AD_DB_PASSWORD.

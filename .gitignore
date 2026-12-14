@@ -1,0 +1,10 @@
+# Credenciales: NUNCA al repositorio
+config.properties
+
+# Base de datos local (se genera con la opción 2 del menú)
+*.db
+
+# IntelliJ / compilación
+.idea/
+out/
+*.iml
